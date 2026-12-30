@@ -1,3 +1,2 @@
-// Preencha seguindo o CHAT.md. Use somente a chave PÚBLICA. Nunca cole a chave "secret" ou "service_role".
-export const SUPABASE_URL = '';  // ex.: endereço que termina em .supabase.co
-export const SUPABASE_KEY = '';  // Publishable key (começa com sb_publishable_)
+export const SUPABASE_URL = 'https://cqgfdndoifbmehbmzvfa.supabase.co/rest/v1/';
+export const SUPABASE_KEY = 'sb_publishable_l9_YG7sKGfycJF_FATC18g_BhTVY0wE';
